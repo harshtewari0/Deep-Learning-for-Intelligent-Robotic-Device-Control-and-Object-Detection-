@@ -22,5 +22,5 @@ This repository contains **only the project report** for academic reference. No 
 ---
 
 ## Keywords
-Deep Learning, YOLOv3, Object Detection, Robotics, Smart Devices, Human–Robot Interaction, Service-Oriented Architecture (SOA)
+Python, ROS noetic, Google Speech-to-Text, MQTT Protocol, YOLOv3, Object Detection, Human–Robot Interaction, Service-Oriented Architecture (SOA)
 
